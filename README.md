@@ -92,4 +92,4 @@ Use the installer only when portable/xcopy deployment is not acceptable for a gi
 
 ## License
 
-MIT
+[MIT License](LICENSE). You may use, modify, and distribute this software freely, but you **must keep the author's copyright notice and license text** in any copy or substantial portion you redistribute.
