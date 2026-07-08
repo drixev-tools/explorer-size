@@ -1,0 +1,41 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Test results
+[Tt]est[Rr]esults/
+*.trx
+
+# Coverage
+coverage.*
+*.coverage
+coverage*.json
+*.opencover.xml
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Project-specific (local-only)
+docs/
+.cursor/
+openspec/
